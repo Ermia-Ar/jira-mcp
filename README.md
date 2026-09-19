@@ -1,6 +1,6 @@
 # Jira MCP Server
 
-A production-quality, read-only **Model Context Protocol (MCP)** server built in **.NET 10** that connects AI coding assistants (such as **Claude Code**, **Codex CLI**, or any MCP-compliant client) to Jira Data Center / Server or Jira Cloud instances (e.g. `https://jira.mamrp.com`).
+A production-quality, read-only **Model Context Protocol (MCP)** server built in **.NET 10** that connects AI coding assistants (such as **Claude Code**, **Codex CLI**, or any MCP-compliant client) to Jira Data Center / Server or Jira Cloud instances .
 
 ---
 
@@ -15,7 +15,7 @@ IJiraService (Application Layer)
     ↓
 Jira.Api (NuGet SDK Client)
     ↓ (Bearer / PAT Authentication)
-Jira REST API (https://jira.mamrp.com)
+Jira REST API 
 ```
 
 All Jira API communication, authentication, endpoint routing, and serialization are managed exclusively through the `Jira.Api` NuGet package.
@@ -49,7 +49,7 @@ It **does not require** a Jira username or email address. Only the Jira URL and 
 ## Requirements
 
 - [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
-- Jira instance (e.g. `https://jira.mamrp.com`)
+- Jira instance 
 - Jira Personal Access Token (PAT)
 
 ---
